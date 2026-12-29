@@ -27,7 +27,7 @@ For instance, instead of using Rotary Position Embedding (RoPE), a mechanism tha
 
 I also adopted pre-layer normalization, following the GPT-2 architecture, where normalization is applied before each attention and feed-forward sublayer.
 
-The image below illustrates the architecture of the Transformer I built:
+The image below illustrates the architecture of the Transformer I built (decoder only):
 
 ![Transformer Architecture](transformer_architecture.png)
 
